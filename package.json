@@ -5,8 +5,7 @@
     "type": "module",
     "scripts": {
         "dev": "vite",
-        "update-sitemap": "node scripts/update-sitemap.js",
-        "build": "npm run update-sitemap && vite build",
+        "build": "vite build",
         "preview": "vite preview"
     },
     "devDependencies": {
