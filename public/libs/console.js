@@ -35,7 +35,7 @@ Some projects are serious. Some are just for fun. All are handcrafted with care,
 
 I’m a sucker for clean code, and I’m not afraid to admit it. I’ve been known to spend hours obsessing over the perfect indentation.
 
-Visit → https://uiguy.dev and waste a few more minutes of your life.
+Visit → https://peterbenoit.com/ and waste a few more minutes of your life.
 
 "${quote}"
 
