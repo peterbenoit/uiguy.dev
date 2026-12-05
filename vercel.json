@@ -1,17 +1,4 @@
 {
-	"redirects": [
-		{
-			"source": "/(.*)",
-			"has": [
-				{
-					"type": "host",
-					"value": "uiguy.dev"
-				}
-			],
-			"destination": "https://www.uiguy.dev/$1",
-			"permanent": true
-		}
-	],
 	"headers": [
 		{
 			"source": "/(.*)",
