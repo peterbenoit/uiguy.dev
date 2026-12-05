@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-
-# Allow all crawlers
-Sitemap: https://www.uiguy.dev/sitemap.xml
